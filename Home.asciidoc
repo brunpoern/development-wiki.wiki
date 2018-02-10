@@ -1,3 +1,0 @@
-= Spring
-
-https://www.youtube.com/watch?v=N39hpGAT43s&index=35&list=WL&t=18s[It's a kind of magic: under the covers of Spring Boot]
