@@ -1,0 +1,15 @@
+= Requirements
+
+* Configuration by environment variables
+* Support for profiles
+* Configuration changes without restart
+* Traceability (what was changed in production) and rollback
+* Centralized configuration
+* Support for encryption and decryption for securiy
+
+= Resources
+
+* Cloud Native Java: Chapter 3 (page 73)
+* https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html[Spring Boot: Externalized Configuration]
+* https://docs.spring.io/spring-boot/docs/current/reference/html/howto-properties-and-configuration.html[Spring Boot: Properties & configuration]
+* http://www.baeldung.com/properties-with-spring[Baeldung: Properties with Spring and Spring Boot]
