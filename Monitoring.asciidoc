@@ -1,0 +1,3 @@
+= Logging
+
+* https://www.innoq.com/de/blog/logging-mit-docker-und-elasticsearch/[Logging mit Docker und Elasticsearch]
