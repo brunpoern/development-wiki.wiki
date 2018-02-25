@@ -1,4 +1,4 @@
-= Resources
+== Microservices
 
 * http://microservices.io/patterns/microservices.html[Microservice Architecture (microservices.io)]
 
