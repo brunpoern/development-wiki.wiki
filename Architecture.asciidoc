@@ -1,7 +1,7 @@
 = Microservices
 
 * http://microservices.io/patterns/microservices.html[Microservice Architecture (microservices.io)]
-* https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/[https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/]
+* https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/[The Data Dichotomy: Rethinking the Way We Treat Data and Services]
 * https://www.confluent.io/blog/toward-functional-programming-analogy-microservices/[Toward a Functional Programming Analogy for Microservices]
 
 = Event Sourcing
