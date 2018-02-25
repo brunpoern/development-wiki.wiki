@@ -2,7 +2,8 @@
 
 * http://microservices.io/patterns/microservices.html[Microservice Architecture (microservices.io)]
 * https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/[The Data Dichotomy: Rethinking the Way We Treat Data and Services (Ben Stopford)]
-* https://www.youtube.com/watch?v=c5sS1dB61Rs[Rethinking Microservices with Stateful Streams by Ben Stopford]
+* https://www.youtube.com/watch?v=c5sS1dB61Rs[Rethinking Microservices with Stateful Streams by Ben Stopford (Video)]
+* https://www.youtube.com/watch?v=p9wcx3aTjuo[Building Event Driven Services with Apache Kafka and Kafka Streams by Ben Stopford (Video)]
 * https://www.confluent.io/blog/toward-functional-programming-analogy-microservices/[Toward a Functional Programming Analogy for Microservices]
 
 = Event Sourcing
