@@ -1,3 +1,4 @@
 = Logging
 
+* https://github.com/mputz86/logging-guidelines/[Logging Guidelines]
 * https://www.innoq.com/de/blog/logging-mit-docker-und-elasticsearch/[Logging mit Docker und Elasticsearch]
