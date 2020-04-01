@@ -13,6 +13,4 @@
 * https://martin.kleppmann.com/2015/03/04/turning-the-database-inside-out.html[Turning the database inside-out with Apache Samza by Martin Kleppmann (Video)]
 * https://www.youtube.com/watch?v=avi-TZI9t2I&t=15s[Event Sourcing and Stream Processing at Scale by Martin Kleppmann (Video)]
 
-= Event Sourcing
-* https://networknt.github.io/light-eventuate-4j/architecture/kafka-eventstore/[Why not use kafka as eventstore]
-* https://medium.com/serialized-io/apache-kafka-is-not-for-event-sourcing-81735c3cf5c/[Apache Kafka is not for Event Sourcing]
+
